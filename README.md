@@ -13,13 +13,18 @@ This is more than a place to collect finished projects. I use it to look back at
 | Project | What it does | Concepts to practice |
 | --- | --- | --- |
 | [Calculator](calculator.py) | Performs addition, subtraction, multiplication, and division. | User input, numbers, conditionals, arithmetic, and formatted output |
+| [Banking Program](bankingprogram.py) | Lets you check a balance, deposit money, and withdraw money from a simple account. | Functions, user input, loops, conditionals, arithmetic, and formatted output |
 
 ## Run a project
 
 Make sure Python is installed, then open a terminal in this folder and run:
 
 ```powershell
+# Calculator
 py calculator.py
+
+# Banking program
+py bankingprogram.py
 ```
 
 ## What's next?
