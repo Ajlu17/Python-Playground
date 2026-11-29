@@ -1,0 +1,44 @@
+# Python Banking Program
+
+# Show Balance / Deposit / Withdraw
+
+def show_balance():
+    print(f"Your balance is ${balance:.2f}!")
+
+def deposit():
+    pass
+
+def withdraw():
+    pass
+
+balance = 0
+is_running = True
+welcome = """
+Banking Program
+1. Show Balance
+2. Deposit
+3. Withdraw
+4. Exit
+    """
+
+while is_running:
+    print(welcome)
+
+    choice = input("Enter your choice (1-4): ")
+
+    if choice == "1":
+        show_balance()
+
+    elif choice == "2":
+        deposit()
+
+    elif choice == "3":
+        withdraw()
+
+    elif choice == "4":
+        is_running = False
+
+    else:
+        print(f"{choice} is not a valid choice.")
+
+print("Thank you! Have a great day!")
